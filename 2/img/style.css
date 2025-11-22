@@ -1,0 +1,87 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 0px;
+}
+
+.head{
+    max-width: 1200px;
+    margin: 0 auto 30px;
+}
+
+h1 {
+    font-size: 2em;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+h3 {
+    font-size: 0.9em;
+    font-weight: 300;
+    color: #666;
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+.pikchers {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.pikchers > div {
+    float: left;
+    padding: 10px;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+    text-align: left;
+    overflow: hidden; 
+}
+
+.pikchers img {
+    display: block;
+    width: 100%;
+    height: auto;
+    filter: grayscale(100%); 
+    transition: filter 0.5s ease, transform 0.5s ease;
+}
+
+.pikchers h2 {
+    font-size: 1em;
+    font-weight: bold;
+    margin: 10px 0 5px;
+}
+
+.pikchers p {
+    font-size: 0.85em;
+    color: #555;
+    line-height: 1.4;
+}
+
+.pikchers > div:hover img {
+    filter: grayscale(0%); 
+    transform: translateY(-5px);
+}
+
+.pikchers::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+@media (min-width: 992px) {
+    .pikchers > div {
+        width: 33.333%;
+    }
+}
+
+@media (min-width: 600px) and (max-width: 991px) {
+    .pikchers > div {
+        width: 50%;
+    }
+}
+
+@media (max-width: 599px) {
+    .pikchers > div {
+        width: 100%;
+    }
+}
