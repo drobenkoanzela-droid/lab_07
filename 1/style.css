@@ -1,60 +1,33 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    text-align: left;
 }
 
-.header, .content, .additional-section, .footer {
-    background-color: #99d0fd;
-    color: #f2f2f2;
-    padding: 20px 10px;
-    margin-bottom: 15px; 
-    box-sizing: border-box;
-}
-
-
-.header {
-    padding: 0; 
-    border-bottom: none;
+.wrapper {
+    display: flex;
+    color: rgb(164, 164, 164);
     border: 3px solid #46a9ff;
 }
 
-.zagolovok {
-    width: 50%; 
-    float: left; 
-    border-right: 2px solid #46a9ff;
-    padding: 20px 10px;
-    box-sizing: border-box;
+.left {
+    width: 50%;
+    border-right: 3px solid #46a9ff;
 }
 
 .menu {
     width: 50%;
-    float: left;
-    padding: 20px 10px;
-    box-sizing: border-box;
+    background: #99d0fd;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
 }
 
-.clear-fix::after {
-    content: "";
-    display: table;
-    clear: both;
-}
-
-
-.content {
-    border-top: 1px solid #000;
-    border-bottom: none;
-    border: 3px solid #46a9ff;
-}
-
-.additional-section {
-    border-top: 1px solid #000;
-    border-bottom: none;
-    border: 5px solid #46a9ff;
-}
-
+.header,
+.content,
+.additional-section,
 .footer {
-    clear: both;
-    border-top: 1px solid #000;
-    border: 3px solid #46a9ff;
+    padding: 15px;
+    background: #99d0fd;
+    border-bottom: 3px solid #46a9ff;
 }
